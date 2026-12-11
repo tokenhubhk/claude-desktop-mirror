@@ -1,17 +1,17 @@
 {
   "tool": "claude-desktop",
-  "win_ver": "18.57950.2",
-  "mac_ver": "18.57950.2",
+  "win_ver": "19.9903.1",
+  "mac_ver": "19.9903.1",
   "win_file": "Claude-win-x64.msix",
   "mac_file": "Claude-mac.dmg",
-  "win_sha256": "4b416b9f671ab52b3d065632550dc15b4f999f1a2898f8f2f2b4414221714e63",
-  "mac_sha256": "d1f70fc6b6c7c798c523a5d4a5cc972dc64eac8acec8030cc73c2e8087e15985",
-  "win_size": 332217014,
-  "mac_size": 446778925,
-  "win_upstream": "https://downloads.claude.ai/releases/win32/x64/18.57950.2/Claude-a2c398029e0bbd446dd069781ec3fae5d4c37b59.msix",
-  "mac_upstream": "https://downloads.claude.ai/releases/darwin/universal/18.57950.2/Claude-a2c398029e0bbd446dd069781ec3fae5d4c37b59.dmg",
-  "mirrored_at_utc": "2026-12-10T03:13:47Z",
-  "claude_code_latest": "2.1.337",
+  "win_sha256": "1c26aae7be4d923febf435c3cac2a4840eb3f76b621c547444b3496b945de6f1",
+  "mac_sha256": "b3110916731ad9fd803bd852cc0454543cbe918f3b19573b2c91b90e6dbab7a9",
+  "win_size": 334124432,
+  "mac_size": 450157798,
+  "win_upstream": "https://downloads.claude.ai/releases/win32/x64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix",
+  "mac_upstream": "https://downloads.claude.ai/releases/darwin/universal/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.dmg",
+  "mirrored_at_utc": "2026-12-11T05:56:16Z",
+  "claude_code_latest": "2.1.341",
   "claude_code_mirrored": [
     "2.1.202",
     "2.1.205",
@@ -56,15 +56,15 @@
     "2.1.330",
     "2.1.334",
     "2.1.335",
-    "2.1.340",
-    "2.1.341"
+    "2.1.341",
+    "2.1.345"
   ],
   "installer_kind": "msix",
-  "cd_cc_pin": "2.1.341",
-  "win_arm64_ver": "18.57950.2",
+  "cd_cc_pin": "2.1.345",
+  "win_arm64_ver": "19.9903.1",
   "win_arm64_file": "Claude-win-arm64.msix",
-  "win_arm64_sha256": "640edb85a39daff59787e8f6254aedd543e47fd5e59da0c920d9670b77d919c1",
-  "win_arm64_size": 319187951,
+  "win_arm64_sha256": "86b89cff1a30346e7925573acdacd1571ea729f682913084513412860bc427bb",
+  "win_arm64_size": 320920646,
   "cd_cc_pins_history": [
     "2.1.202",
     "2.1.205",
@@ -109,6 +109,7 @@
     "2.1.330",
     "2.1.334",
     "2.1.335",
-    "2.1.341"
+    "2.1.341",
+    "2.1.345"
   ]
 }

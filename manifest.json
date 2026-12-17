@@ -11,7 +11,7 @@
   "win_upstream": "https://downloads.claude.ai/releases/win32/x64/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.msix",
   "mac_upstream": "https://downloads.claude.ai/releases/darwin/universal/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.dmg",
   "mirrored_at_utc": "2026-12-16T05:59:14Z",
-  "claude_code_latest": "2.1.350",
+  "claude_code_latest": "2.1.351",
   "claude_code_mirrored": [
     "2.1.202",
     "2.1.205",
@@ -59,8 +59,8 @@
     "2.1.341",
     "2.1.345",
     "2.1.347",
-    "2.1.349",
-    "2.1.350"
+    "2.1.350",
+    "2.1.351"
   ],
   "installer_kind": "msix",
   "cd_cc_pin": "2.1.347",
